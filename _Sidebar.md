@@ -1,3 +1,5 @@
+## 会议记录
+
 ## 设计说明
 * [类图](https://github.com/njustc/stconline/wiki/设计说明#类图)
 * [状态图](https://github.com/njustc/stconline/wiki/设计说明#状态图)
