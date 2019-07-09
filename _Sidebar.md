@@ -4,8 +4,9 @@
 * [2019.05.23 会议记录3](https://github.com/njustc/stconline/wiki/会议记录#2019年5月23日-会议记录3)
 * [2019.05.30 会议记录4](https://github.com/njustc/stconline/wiki/会议记录#2019年5月30日-会议记录4)
 * [2019.06.06 会议记录5](https://github.com/njustc/stconline/wiki/会议记录#2019年6月6日-会议记录5)
-* [2019.06.27 会议记录6](https://github.com/njustc/stconline/wiki/会议记录#2019年6月27日-会议记录6)
-* [2019.07.02 会议记录7](https://github.com/njustc/stconline/wiki/会议记录#2019年7月2日-会议记录7)
+* [2019.06.13 会议记录6](https://github.com/njustc/stconline/wiki/会议记录#2019年6月13日-会议记录6)
+* [2019.06.27 会议记录7](https://github.com/njustc/stconline/wiki/会议记录#2019年6月27日-会议记录7)
+* [2019.07.02 会议记录8](https://github.com/njustc/stconline/wiki/会议记录#2019年7月2日-会议记录8)
 
 ## 设计说明
 * [类图](https://github.com/njustc/stconline/wiki/设计说明#类图)
